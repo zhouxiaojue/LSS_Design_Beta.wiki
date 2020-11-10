@@ -1,0 +1,1 @@
+This is the imaging process pipeline I created using multiple software, including Afni, FSL, ANTS. It's most powerful resource is to use HTCondor to parallel process the group template generations, which usually takes more than six hours down to within two hours. 
